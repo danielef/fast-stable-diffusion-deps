@@ -1,3 +1,10 @@
+## [1.0.21](https://github.com/danielef/fast-stable-diffusion-deps/compare/v1.0.20...v1.0.21) (2026-12-13)
+
+
+### Bug Fixes
+
+* **deps:** update dependency kornia to v0.9.2 ([27a82e2](https://github.com/danielef/fast-stable-diffusion-deps/commit/27a82e23ae616f976fa4821a6840ec85ba1b2c2f))
+
 ## [1.0.20](https://github.com/danielef/fast-stable-diffusion-deps/compare/v1.0.19...v1.0.20) (2026-11-14)
 
 
