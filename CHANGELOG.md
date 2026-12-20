@@ -1,3 +1,10 @@
+## [1.0.23](https://github.com/danielef/fast-stable-diffusion-deps/compare/v1.0.22...v1.0.23) (2026-12-20)
+
+
+### Bug Fixes
+
+* **deps:** update dependency audioop-lts to v0.3.1 ([a3bcd9a](https://github.com/danielef/fast-stable-diffusion-deps/commit/a3bcd9a19cdfdf24b55b700f730da55b65058998))
+
 ## [1.0.22](https://github.com/danielef/fast-stable-diffusion-deps/compare/v1.0.21...v1.0.22) (2026-12-20)
 
 
