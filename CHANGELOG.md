@@ -1,3 +1,10 @@
+## [1.0.22](https://github.com/danielef/fast-stable-diffusion-deps/compare/v1.0.21...v1.0.22) (2026-12-20)
+
+
+### Bug Fixes
+
+* **deps:** update dependency diskcache to v5.6.4 ([5ae9f78](https://github.com/danielef/fast-stable-diffusion-deps/commit/5ae9f78c9cc08bc3f380e53b63cfc3b1132b18e2))
+
 ## [1.0.21](https://github.com/danielef/fast-stable-diffusion-deps/compare/v1.0.20...v1.0.21) (2026-12-13)
 
 
